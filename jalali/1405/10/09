@@ -31,7 +31,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": "2026-12-30T22:38:58+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T02:21:56+03:30",
       "history": []
     },
     "RAI7510": {
@@ -65,7 +65,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": "2026-12-30T22:38:58+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T02:21:56+03:30",
       "history": []
     }
   },
@@ -100,7 +100,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": "2026-12-30T22:38:58+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T02:21:56+03:30",
       "history": []
     },
     "RAI7511": {
@@ -133,7 +133,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": "2026-12-30T22:38:58+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T02:21:56+03:30",
       "history": []
     }
   }
