@@ -61,6 +61,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IRC646": {
+      "flight_number": "IRC646",
+      "airline": {
+        "en": "Iran Aseman Airlines",
+        "fa": "آسمان"
+      },
+      "airport": {
+        "en": "Bandar Abbas",
+        "fa": "بندرعباس"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T12:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:21:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
