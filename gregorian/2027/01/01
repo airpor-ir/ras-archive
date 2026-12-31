@@ -1,5 +1,36 @@
 {
   "arrivals": {
+    "SHI4326": {
+      "flight_number": "SHI4326",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T08:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:11:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "IRC3940": {
       "flight_number": "IRC3940",
       "airline": {
@@ -33,6 +64,39 @@
     }
   },
   "departures": {
+    "SHI5574": {
+      "flight_number": "SHI5574",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T09:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-31T18:11:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "IRC3941": {
       "flight_number": "IRC3941",
       "airline": {
