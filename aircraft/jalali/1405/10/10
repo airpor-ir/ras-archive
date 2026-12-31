@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "MRJ2839": {
+      "flight_number": "MRJ2839",
+      "registration": "EP-SSN",
+      "type": null,
+      "icao24": "734e6e",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "MRJ2838": {
+      "flight_number": "MRJ2838",
+      "registration": "EP-SSN",
+      "type": null,
+      "icao24": "734e6e",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

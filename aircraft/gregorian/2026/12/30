@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "VRH5920": {
+      "flight_number": "VRH5920",
+      "registration": "EP-VAI",
+      "type": "B733",
+      "icao24": "735829",
+      "tracked_from": "2026-12-30T09:48:08+03:30",
+      "tracked_to": "2026-12-30T09:48:08+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "RAI7510": {
+      "flight_number": "RAI7510",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "VRH5921": {
+      "flight_number": "VRH5921",
+      "registration": "EP-VAI",
+      "type": "B733",
+      "icao24": "735829",
+      "tracked_from": "2026-12-30T12:06:00+03:30",
+      "tracked_to": "2026-12-30T12:06:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "RAI7511": {
+      "flight_number": "RAI7511",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
