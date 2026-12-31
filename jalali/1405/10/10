@@ -92,16 +92,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T09:45:00",
-      "estimated": null,
+      "estimated": "2026-12-31T09:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "remark": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 09:30 | طبق برنامه"
       },
       "belt": null,
       "board_registration": null,
@@ -109,7 +112,34 @@
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:42:14+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T09:30:00"
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 09:30 | طبق برنامه"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
