@@ -1,0 +1,7 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,VRH5920,2026-12-30,VRH5920,EP-VAI,B733,735829,2026-12-30T09:48:08+03:30,2026-12-30T09:48:08+03:30,adsb.lol
+arrivals,RAI7510,2026-12-30,RAI7510,EP-NEB,,7338a2,,,board THR
+departures,VRH5921,2026-12-30,VRH5921,EP-VAI,B733,735829,2026-12-30T12:06:00+03:30,2026-12-30T12:06:00+03:30,flightradar24
+departures,RAI7511,2026-12-30,RAI7511,EP-NEB,,7338a2,,,board THR
+arrivals,MRJ2839,2026-12-31,MRJ2839,EP-SSN,,734e6e,,,board THR
+departures,MRJ2838,2026-12-31,MRJ2838,EP-SSN,,734e6e,,,board THR

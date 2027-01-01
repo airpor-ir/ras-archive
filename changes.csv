@@ -1,0 +1,134 @@
+direction,id,date,flight_number,at,field,from,to
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T07:32:11+03:30,estimated,,2026-12-31T07:50:00
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:02:11+03:30,actual,,2026-12-31T07:55:00
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:02:11+03:30,dispatch_status_en,On Time,Arrived
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:02:11+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:02:11+03:30,remark_en,,Baggage Claim
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:02:11+03:30,remark_fa,,دریافت بار
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:02:11+03:30,board_status_fa,طبق برنامه,تخمین نشست 07:50 | نشست07:55 | دریافت بار
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:52:20+03:30,remark_en,Baggage Claim,Baggage Claim Closed
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:52:20+03:30,remark_fa,دریافت بار,پایان دریافت بار
+arrivals,MRJ2839,2026-12-31,MRJ2839,2026-12-31T08:52:20+03:30,board_status_fa,تخمین نشست 07:50 | نشست07:55 | دریافت بار,تخمین نشست 07:50 | نشست07:55 | پایان دریافت بار
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T08:42:14+03:30,estimated,,2026-12-31T09:30:00
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T08:42:14+03:30,remark_en,,Estimated Landing
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T08:42:14+03:30,remark_fa,,تخمین نشست
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T08:42:14+03:30,board_status_fa,طبق برنامه,تخمین نشست 09:30 | طبق برنامه
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:42:06+03:30,actual,,2026-12-31T09:36:00
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:42:06+03:30,dispatch_status_en,On Time,Arrived
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:42:06+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:42:06+03:30,remark_en,Estimated Landing,Baggage Claim
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:42:06+03:30,remark_fa,تخمین نشست,دریافت بار
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:42:06+03:30,board_status_fa,تخمین نشست 09:30 | طبق برنامه,تخمین نشست 09:30 | نشست09:36 | دریافت بار
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:52:13+03:30,remark_en,Baggage Claim,Baggage Claim Closed
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:52:13+03:30,remark_fa,دریافت بار,پایان دریافت بار
+arrivals,PRS5448,2026-12-31,PRS5448,2026-12-31T09:52:13+03:30,board_status_fa,تخمین نشست 09:30 | نشست09:36 | دریافت بار,تخمین نشست 09:30 | نشست09:36 | پایان دریافت بار
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:02:11+03:30,dispatch_status_en,On Time,
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:02:11+03:30,dispatch_status_fa,طبق برنامه,
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:02:11+03:30,remark_en,,Check-in Now
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:02:11+03:30,remark_fa,,پذیرش مسافر
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:02:11+03:30,board_status_fa,طبق برنامه,پذیرش مسافر
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:02:11+03:30,check_in_text,,8-9
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T09:52:13+03:30,board_status_fa,پذیرش مسافر,ورود به سالن بازرسی | پذیرش مسافر
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:02:15+03:30,remark_en,Check-in Now,Boarding
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:02:15+03:30,remark_fa,پذیرش مسافر,در حال سوار شدن
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:02:15+03:30,board_status_fa,ورود به سالن بازرسی | پذیرش مسافر,در حال سوار شدن
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:22:20+03:30,actual,,2026-12-31T10:20:00
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:22:20+03:30,dispatch_status_en,,Departed
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:22:20+03:30,dispatch_status_fa,,پروازکرد
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:22:20+03:30,remark_en,Boarding,
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:22:20+03:30,remark_fa,در حال سوار شدن,
+departures,PRS9360,2026-12-31,PRS9360,2026-12-31T10:22:20+03:30,board_status_fa,در حال سوار شدن,پروازکرد10:20
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:11:32+03:30,dispatch_status_en,On Time,
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:11:32+03:30,dispatch_status_fa,طبق برنامه,
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:11:32+03:30,remark_en,,Check-in Now
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:11:32+03:30,remark_fa,,پذیرش مسافر
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:11:32+03:30,board_status_fa,طبق برنامه,پذیرش مسافر
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:11:32+03:30,check_in_text,,4
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T20:31:32+03:30,board_status_fa,پذیرش مسافر,ورود به سالن بازرسی | پذیرش مسافر
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:11:33+03:30,remark_en,Check-in Now,Check-in Closed
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:11:33+03:30,remark_fa,پذیرش مسافر,پایان پذیرش مسافر
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:11:33+03:30,board_status_fa,ورود به سالن بازرسی | پذیرش مسافر,ورود به سالن بازرسی | پایان پذیرش مسافر
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:21:30+03:30,actual,,2026-12-31T21:15:00
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:21:30+03:30,dispatch_status_en,,Departed
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:21:30+03:30,dispatch_status_fa,,پروازکرد
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:21:30+03:30,remark_en,Check-in Closed,
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:21:30+03:30,remark_fa,پایان پذیرش مسافر,
+departures,MRJ2838,2026-12-31,MRJ2838,2026-12-31T21:21:30+03:30,board_status_fa,ورود به سالن بازرسی | پایان پذیرش مسافر,پروازکرد21:15
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,estimated,,2027-01-01T08:40:00
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,actual,,2027-01-01T08:41:00
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,dispatch_status_en,On Time,Arrived
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,remark_en,,Baggage Claim Closed
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,remark_fa,,پایان دریافت بار
+arrivals,SHI4326,2027-01-01,SHI4326,2027-01-01T14:31:48+03:30,board_status_fa,طبق برنامه,تخمین نشست 08:40 | نشست08:41 | پایان دریافت بار
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,estimated,,2027-01-01T09:36:00
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,actual,,2027-01-01T09:18:00
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,dispatch_status_en,On Time,Arrived
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,remark_en,,Baggage Claim Closed
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,remark_fa,,پایان دریافت بار
+arrivals,IRC3940,2027-01-01,IRC3940,2027-01-01T14:31:48+03:30,board_status_fa,طبق برنامه,تخمین نشست 09:36 | نشست09:18 | پایان دریافت بار
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,estimated,,2027-01-01T12:45:00
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,actual,,2027-01-01T12:45:00
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,dispatch_status_en,On Time,Arrived
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,remark_en,,Baggage Claim Closed
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,remark_fa,,پایان دریافت بار
+arrivals,IRC646,2027-01-01,IRC646,2027-01-01T14:31:48+03:30,board_status_fa,طبق برنامه,تخمین نشست 12:45 | نشست12:45 | پایان دریافت بار
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T14:31:48+03:30,estimated,,2027-01-01T15:00:00
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T14:31:48+03:30,remark_en,,Estimated Landing
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T14:31:48+03:30,remark_fa,,تخمین نشست
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T14:31:48+03:30,board_status_fa,طبق برنامه,تخمین نشست 15:00 | طبق برنامه
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T17:41:31+03:30,actual,,2027-01-01T15:06:00
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T17:41:31+03:30,dispatch_status_en,On Time,Arrived
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T17:41:31+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T17:41:31+03:30,remark_en,Estimated Landing,Baggage Claim Closed
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T17:41:31+03:30,remark_fa,تخمین نشست,پایان دریافت بار
+arrivals,SHI5575,2027-01-01,SHI5575,2027-01-01T17:41:31+03:30,board_status_fa,تخمین نشست 15:00 | طبق برنامه,تخمین نشست 15:00 | نشست15:06 | پایان دریافت بار
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T17:41:31+03:30,actual,,2027-01-01T17:18:00
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T17:41:31+03:30,dispatch_status_en,On Time,Arrived
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T17:41:31+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T17:41:31+03:30,remark_en,,Baggage Claim
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T17:41:31+03:30,remark_fa,,دریافت بار
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T17:41:31+03:30,board_status_fa,طبق برنامه,نشست17:18 | دریافت بار
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T23:23:31+03:30,remark_en,Baggage Claim,Baggage Claim Closed
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T23:23:31+03:30,remark_fa,دریافت بار,پایان دریافت بار
+arrivals,KRU2633,2027-01-01,KRU2633,2027-01-01T23:23:31+03:30,board_status_fa,نشست17:18 | دریافت بار,نشست17:18 | پایان دریافت بار
+arrivals,KIS7136,2027-01-01,KIS7136,2027-01-01T17:41:31+03:30,actual,,2027-01-01T16:30:00
+arrivals,KIS7136,2027-01-01,KIS7136,2027-01-01T17:41:31+03:30,dispatch_status_en,On Time,Arrived
+arrivals,KIS7136,2027-01-01,KIS7136,2027-01-01T17:41:31+03:30,dispatch_status_fa,طبق برنامه,نشست
+arrivals,KIS7136,2027-01-01,KIS7136,2027-01-01T17:41:31+03:30,remark_en,,Baggage Claim Closed
+arrivals,KIS7136,2027-01-01,KIS7136,2027-01-01T17:41:31+03:30,remark_fa,,پایان دریافت بار
+arrivals,KIS7136,2027-01-01,KIS7136,2027-01-01T17:41:31+03:30,board_status_fa,طبق برنامه,نشست16:30 | پایان دریافت بار
+departures,SHI5574,2027-01-01,SHI5574,2027-01-01T14:31:48+03:30,actual,,2027-01-01T09:49:00
+departures,SHI5574,2027-01-01,SHI5574,2027-01-01T14:31:48+03:30,dispatch_status_en,On Time,Departed
+departures,SHI5574,2027-01-01,SHI5574,2027-01-01T14:31:48+03:30,dispatch_status_fa,طبق برنامه,پروازکرد
+departures,SHI5574,2027-01-01,SHI5574,2027-01-01T14:31:48+03:30,board_status_fa,طبق برنامه,پروازکرد09:49
+departures,SHI5574,2027-01-01,SHI5574,2027-01-01T14:31:48+03:30,check_in_text,,1-2
+departures,IRC3941,2027-01-01,IRC3941,2027-01-01T14:31:48+03:30,actual,,2027-01-01T10:16:00
+departures,IRC3941,2027-01-01,IRC3941,2027-01-01T14:31:48+03:30,dispatch_status_en,On Time,Departed
+departures,IRC3941,2027-01-01,IRC3941,2027-01-01T14:31:48+03:30,dispatch_status_fa,طبق برنامه,پروازکرد
+departures,IRC3941,2027-01-01,IRC3941,2027-01-01T14:31:48+03:30,board_status_fa,طبق برنامه,پروازکرد10:16
+departures,IRC3941,2027-01-01,IRC3941,2027-01-01T14:31:48+03:30,check_in_text,,8-9
+departures,SHI4327,2027-01-01,SHI4327,2027-01-01T17:41:31+03:30,actual,,2027-01-01T16:10:00
+departures,SHI4327,2027-01-01,SHI4327,2027-01-01T17:41:31+03:30,dispatch_status_en,On Time,Departed
+departures,SHI4327,2027-01-01,SHI4327,2027-01-01T17:41:31+03:30,dispatch_status_fa,طبق برنامه,پروازکرد
+departures,SHI4327,2027-01-01,SHI4327,2027-01-01T17:41:31+03:30,board_status_fa,طبق برنامه,پروازکرد16:10
+departures,SHI4327,2027-01-01,SHI4327,2027-01-01T17:41:31+03:30,check_in_text,,1-2
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T17:41:31+03:30,dispatch_status_en,On Time,
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T17:41:31+03:30,dispatch_status_fa,طبق برنامه,
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T17:41:31+03:30,remark_en,,Boarding
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T17:41:31+03:30,remark_fa,,در حال سوار شدن
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T17:41:31+03:30,board_status_fa,طبق برنامه,در حال سوار شدن
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T17:41:31+03:30,check_in_text,,8
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T23:23:31+03:30,actual,,2027-01-01T18:02:00
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T23:23:31+03:30,dispatch_status_en,,Departed
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T23:23:31+03:30,dispatch_status_fa,,پروازکرد
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T23:23:31+03:30,remark_en,Boarding,
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T23:23:31+03:30,remark_fa,در حال سوار شدن,
+departures,KRU2632,2027-01-01,KRU2632,2027-01-01T23:23:31+03:30,board_status_fa,در حال سوار شدن,پروازکرد18:02
+departures,KIS7137,2027-01-01,KIS7137,2027-01-01T17:41:31+03:30,actual,,2027-01-01T17:24:00
+departures,KIS7137,2027-01-01,KIS7137,2027-01-01T17:41:31+03:30,dispatch_status_en,On Time,Departed
+departures,KIS7137,2027-01-01,KIS7137,2027-01-01T17:41:31+03:30,dispatch_status_fa,طبق برنامه,پروازکرد
+departures,KIS7137,2027-01-01,KIS7137,2027-01-01T17:41:31+03:30,board_status_fa,طبق برنامه,پروازکرد17:24
+departures,KIS7137,2027-01-01,KIS7137,2027-01-01T17:41:31+03:30,check_in_text,,1-2
