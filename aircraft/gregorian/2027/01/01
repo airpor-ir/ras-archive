@@ -1,0 +1,94 @@
+{
+  "arrivals": {
+    "SHI4326": {
+      "flight_number": "SHI4326",
+      "registration": "EP-FSG",
+      "type": "B735",
+      "icao24": "731a67",
+      "tracked_from": "2027-01-01T07:44:05+03:30",
+      "tracked_to": "2027-01-01T08:43:14+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC646": {
+      "flight_number": "IRC646",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2027-01-01T10:49:29+03:30",
+      "tracked_to": "2027-01-01T10:49:29+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI5575": {
+      "flight_number": "SHI5575",
+      "registration": "EP-FSG",
+      "type": "B735",
+      "icao24": "731a67",
+      "tracked_from": "2027-01-01T13:14:57+03:30",
+      "tracked_to": "2027-01-01T15:17:48+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KRU2633": {
+      "flight_number": "KRU2633",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T16:12:44+03:30",
+      "tracked_to": "2027-01-01T16:12:44+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "KIS7137": {
+      "flight_number": "KIS7137",
+      "registration": "EP-LCQ",
+      "type": "F100",
+      "icao24": "733071",
+      "tracked_from": "2027-01-01T17:35:54+03:30",
+      "tracked_to": "2027-01-01T17:35:54+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "SHI5574": {
+      "flight_number": "SHI5574",
+      "registration": "EP-FSG",
+      "type": "B735",
+      "icao24": "731a67",
+      "tracked_from": "2027-01-01T09:47:19+03:30",
+      "tracked_to": "2027-01-01T09:47:19+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC647": {
+      "flight_number": "IRC647",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2027-01-01T14:26:17+03:30",
+      "tracked_to": "2027-01-01T16:23:23+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4327": {
+      "flight_number": "SHI4327",
+      "registration": "EP-FSG",
+      "type": "B735",
+      "icao24": "731a67",
+      "tracked_from": "2027-01-01T16:28:27+03:30",
+      "tracked_to": "2027-01-01T16:28:27+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
